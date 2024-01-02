@@ -2,7 +2,7 @@
 
 site de cadastro de cliente, aplicação angular. 
 
-terminal 1: npm run api
+terminal 1: npm run api / 
 terminal 2: npm run start
 
 
