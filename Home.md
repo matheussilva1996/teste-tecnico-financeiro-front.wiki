@@ -1,6 +1,9 @@
 # teste-tecnico-financeiro-front
 
-# 1 site de cadastro de cliente, aplicação angular. 
+site de cadastro de cliente, aplicação angular. 
+
+terminal 1: npm run api
+terminal 2: npm run start
 
 
 ![Captura de Tela 2024-01-02 às 15 19 12](https://github.com/matheussilva1996/teste-tecnico-financeiro-front/assets/33947055/36187fa0-e493-4294-b203-801eebc163e2)
